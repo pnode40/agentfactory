@@ -1,0 +1,14 @@
+{
+  "name": "agent-factory-api",
+  "version": "1.0.0",
+  "description": "Azure Function proxying Agent Factory chat requests to Azure OpenAI",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.6.0",
+    "@azure/identity": "^4.5.0",
+    "openai": "^4.77.0"
+  }
+}
